@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+
+body {
+    background: linear-gradient(135deg, #fdf6f6 0%, #f4e3e5 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    flex-direction: column;
+    font-family: "Elms Sans", sans-serif;
+}
+
+#cep{
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 8px;
+    border-color: #f194c7;
+    font-family: "Elms Sans", sans-serif;
+}
+
+
+button{
+    border-radius: 10px;
+    background-color: rgba(177, 118, 160, 0.35);
+    margin-top: 50px;
+    border-width: 8px;
+    border-color: #f194c7;
+    font-size: 20px;
+    padding: 8px;
+}
+
+
+p{
+    color: #ffffff;
+    margin-top: 30px;
+    
+    
+}
+
+#resultado{
+    display: none;
+    box-shadow: 0 20px 30px rgba(117, 1, 82, 0.35);
+    border-radius: 15px;
+    background-color: #f194c7;
+    margin-top: 30px;
+    padding: 15px;
+
+}
